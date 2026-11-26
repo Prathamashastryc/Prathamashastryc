@@ -19,3 +19,5 @@ Languages:
 
 What I use:
 [![My Skills](https://skillicons.dev/icons?i=androidstudio,clion,cloudflare,codepen,linux,neovim,powershell,sublime,ubuntu,vscode,windows)](https://skillicons.dev)
+
+<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=prathamashastryc&show_icons=true&locale=en" alt="prathamashastryc" /></p>
